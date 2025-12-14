@@ -1,0 +1,20 @@
+crypto_messenger/
+├── main.py
+├── gui.py
+├── auth.py
+├── crypto/
+│   ├── __init__.py
+│   ├── rsa.py
+│   ├── diffie_hellman.py
+│   ├── aes.py
+│   ├── des.py
+│   └── md5.py
+├── storage.py
+├── network.py
+├── message_handler.py
+├── config.py
+├── data/
+│   ├── users.json
+│   ├── conversations/
+│   └── keys/
+└── requirements.txt

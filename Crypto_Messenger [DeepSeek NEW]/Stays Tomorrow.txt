@@ -1,0 +1,5 @@
+1. Why aren't the DES keys saved?
+2. The new conversations don't appear immediately in the GUI.
+3. How it is logical to change the encryption algo in the middle of the conversation?
+4. Documentation.
+5. Test other functionalities.

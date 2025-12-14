@@ -1,0 +1,26 @@
+{
+  "participants": [
+    "mezo",
+    "peter"
+  ],
+  "messages": [
+    {
+      "sender": "peter",
+      "receiver": "mezo",
+      "content": "test",
+      "encrypted_content": "Hognbok/uyVAhC08SRM3ywHQWfSL7uFIG/8ZrcJNevE=",
+      "algorithm": "AES",
+      "timestamp": "2025-12-14T01:50:56.545094",
+      "message_id": "f284c826-8fa5-41aa-b718-b6fd88538af4"
+    },
+    {
+      "sender": "mezo",
+      "receiver": "peter",
+      "content": "hiiiiiii",
+      "encrypted_content": "9a+50xEbj7puyeB1tLHZ45nC1L58duLX",
+      "algorithm": "DES",
+      "timestamp": "2025-12-14T01:51:15.198270",
+      "message_id": "5579c158-96a0-4d2f-8480-0b2e41283cbf"
+    }
+  ]
+}
